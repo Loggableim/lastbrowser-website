@@ -1,17 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>LastBrowser Releases &amp; Changelog</title>
+    <title>Lastbrowser Releases &amp; Changelog</title>
     <link>https://lastbrowser.com/changelog/</link>
-    <description>Offizieller Release- und Update-Feed für LastBrowser – Der AI-native Windows-Browser.</description>
+    <description>Offizieller Release- und Update-Feed für Lastbrowser – Der AI-native Windows-Browser.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 12 Oct 2026 06:44:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 09 Dec 2026 11:15:00 GMT</lastBuildDate>
     <atom:link href="https://lastbrowser.com/changelog/feed.xml" rel="self" type="application/rss+xml"/>
-    
-    <item><title>LastBrowser v0.1.55</title><link>https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.55</link><guid isPermaLink="false">lastbrowser-v0.1.55</guid><pubDate>Mon, 12 Oct 2026 06:44:20 GMT</pubDate><description><![CDATA[<p>Veröffentlicht am 12. Oktober 2026. Standardchat kann während des Starts gestoppt werden; Quickchat zeigt Stop während der Modellsuche. Modellkataloge werden je Profil und Konfiguration wiederverwendet. Bekannte Einschränkungen: Beim ersten Start kann eine schwarze Fläche bis Strg+R erscheinen; die signierte Version ist noch nicht in der VM abgenommen. Eine Verbesserung der Chat-Latenz ist nicht bestätigt.</p>]]></description></item>
 
     <item>
-      <title>LastBrowser v0.1.53 – First-run navigation fix</title>
+      <title>Lastbrowser v0.1.64 – Daybreak Store candidate</title>
+      <link>https://lastbrowser.com/changelog/</link>
+      <guid isPermaLink="false">lastbrowser-v0.1.64</guid>
+      <pubDate>Mon, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p>Four Daybreak packages: loopback isolation, secrets at rest, agent authority, and signed updates. MSIX 1.1.64.0 is built; Partner Center upload and certification follow separately.</p>
+        <p><a href="https://lastbrowser.com/blog/daybreak-loopback-0-1-64/">Package 1</a> · <a href="https://lastbrowser.com/blog/daybreak-secrets-0-1-64/">Package 2</a> · <a href="https://lastbrowser.com/blog/daybreak-agent-0-1-64/">Package 3</a> · <a href="https://lastbrowser.com/blog/daybreak-updates-0-1-64/">Package 4</a>.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.63 – Post-quantum vault &amp; Daybreak Highs</title>
+      <link>https://lastbrowser.com/blog/post-quantum-vault-0-1-63/</link>
+      <guid isPermaLink="false">lastbrowser-v0.1.63</guid>
+      <pubDate>Mon, 08 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p>Hybrid post-quantum vault phase A, Daybreak Highs closed, Windows distribution Store/MSIX-first.</p>
+        <p><a href="https://lastbrowser.com/blog/post-quantum-vault-0-1-63/">Engineering post</a>.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.62 RC2 – unsigned Windows beta</title>
+      <link>https://github.com/Loggableim/lastbrowser/releases/tag/beta-0.1.62-rc2</link>
+      <guid isPermaLink="false">lastbrowser-beta-0.1.62-rc2</guid>
+      <pubDate>Thu, 20 Nov 2026 21:05:02 GMT</pubDate>
+      <description><![CDATA[
+        <p>File-like external links, mouse Back/Forward on Windows, and preserved local AI provider selection.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.60 – Linux preview &amp; Sidekick startup</title>
+      <link>https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.60</link>
+      <guid isPermaLink="false">lastbrowser-v0.1.60</guid>
+      <pubDate>Sun, 25 Oct 2026 15:26:25 GMT</pubDate>
+      <description><![CDATA[
+        <p>Linux x64 AppImage/tar.gz preview, Sidekick startup without auth timeout, new-tab home improvements, loopback-only webhook gateway.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.59 – smaller Windows installer</title>
+      <link>https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.59</link>
+      <guid isPermaLink="false">lastbrowser-v0.1.59</guid>
+      <pubDate>Wed, 22 Oct 2026 21:13:51 GMT</pubDate>
+      <description><![CDATA[
+        <p>Windows installer reduced to ~300 MB by excluding bundled model weights. Certum-signed Setup and Portable.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.58 – beta channel &amp; release pipelines</title>
+      <link>https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.58</link>
+      <guid isPermaLink="false">lastbrowser-v0.1.58</guid>
+      <pubDate>Fri, 17 Oct 2026 16:53:22 GMT</pubDate>
+      <description><![CDATA[
+        <p>Beta update subscription notice for unsigned dailies; daily-beta and stable pipelines; GPL-3.0 follow-up.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lastbrowser v0.1.53 – First-run navigation fix</title>
       <link>https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.53</link>
       <guid isPermaLink="false">lastbrowser-v0.1.53</guid>
       <pubDate>Sun, 11 Oct 2026 01:42:02 GMT</pubDate>
@@ -22,7 +82,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.45 Beta – Compact composer and setup updates</title>
+      <title>Lastbrowser v0.1.45 Beta – Compact composer and setup updates</title>
       <link>https://lastbrowser.com/releases/#v0.1.45</link>
       <guid isPermaLink="false">lastbrowser-v0.1.45</guid>
       <pubDate>Mon, 05 Oct 2026 08:57:03 GMT</pubDate>
@@ -34,7 +94,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.43 Beta – Alibaba workspace and provider fixes</title>
+      <title>Lastbrowser v0.1.43 Beta – Alibaba workspace and provider fixes</title>
       <link>https://lastbrowser.com/releases/#v0.1.43</link>
       <guid isPermaLink="false">lastbrowser-v0.1.43</guid>
       <pubDate>Fri, 02 Oct 2026 02:50:59 GMT</pubDate>
@@ -45,7 +105,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.42 Beta – Persistent goals and provider stability</title>
+      <title>Lastbrowser v0.1.42 Beta – Persistent goals and provider stability</title>
       <link>https://lastbrowser.com/releases/#v0.1.42</link>
       <guid isPermaLink="false">lastbrowser-v0.1.42</guid>
       <pubDate>Thu, 01 Oct 2026 16:55:01 GMT</pubDate>
@@ -59,7 +119,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.41 Beta – Stability and Teamwork reliability updates</title>
+      <title>Lastbrowser v0.1.41 Beta – Stability and Teamwork reliability updates</title>
       <link>https://lastbrowser.com/releases/#v0.1.41</link>
       <guid isPermaLink="false">lastbrowser-v0.1.41</guid>
       <pubDate>Wed, 30 Sep 2026 23:35:09 GMT</pubDate>
@@ -73,7 +133,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.38 Beta – Stability and provider updates</title>
+      <title>Lastbrowser v0.1.38 Beta – Stability and provider updates</title>
       <link>https://lastbrowser.com/releases/#v0.1.38</link>
       <guid isPermaLink="false">lastbrowser-v0.1.38</guid>
       <pubDate>Tue, 29 Sep 2026 19:11:40 GMT</pubDate>
@@ -87,7 +147,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.34 Beta – Multi-Account Spaces &amp; Castlabs Widevine DRM L3</title>
+      <title>Lastbrowser v0.1.34 Beta – Multi-Account Spaces &amp; Castlabs Widevine DRM L3</title>
       <link>https://lastbrowser.com/releases/#v0.1.34</link>
       <guid isPermaLink="false">lastbrowser-v0.1.34</guid>
       <pubDate>Mon, 28 Sep 2026 10:00:00 GMT</pubDate>
@@ -103,7 +163,7 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.33 Beta – ConPTY Terminal &amp; Split-View Polish</title>
+      <title>Lastbrowser v0.1.33 Beta – ConPTY Terminal &amp; Split-View Polish</title>
       <link>https://lastbrowser.com/releases/#v0.1.33</link>
       <guid isPermaLink="false">lastbrowser-v0.1.33</guid>
       <pubDate>Fri, 18 Sep 2026 14:30:00 GMT</pubDate>
@@ -118,15 +178,15 @@
     </item>
 
     <item>
-      <title>LastBrowser v0.1.32 Beta – Sidekick Copilot &amp; BYOK Integration</title>
+      <title>Lastbrowser v0.1.32 Beta – Nova AI Copilot &amp; BYOK Integration</title>
       <link>https://lastbrowser.com/releases/#v0.1.32</link>
       <guid isPermaLink="false">lastbrowser-v0.1.32</guid>
       <pubDate>Sun, 06 Sep 2026 09:15:00 GMT</pubDate>
       <description><![CDATA[
         <p>Neuerungen in Version 0.1.32 Beta:</p>
         <ul>
-          <li>Sidekick Copilot mit anpassbarer Mentalität und Rollenkonfiguration.</li>
-          <li>Konfigurierbare KI-Provider und lokale Ollama-Modelle für Sidekick.</li>
+          <li>Nova AI Copilot mit anpassbarer Mentalität und Rollenkonfiguration.</li>
+          <li>Konfigurierbare KI-Provider und lokale Ollama-Modelle für Nova AI.</li>
           <li>Lokale DPAPI-Verschlüsselung aller API-Keys im Windows Credential Manager.</li>
         </ul>
       ]]></description>

@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Changelog &amp; Roadmap – LastBrowser</title>
-<meta name="description" content="Versionshistorie und Roadmap von LastBrowser: Öffentliche Versionen und kommende Release-Kandidaten.">
-<meta property="og:title" content="Changelog &amp; Roadmap – LastBrowser">
-<meta property="og:description" content="Alle Neuerungen, Fehlerbehebungen und Meilensteine von LastBrowser im Überblick.">
+<title>Changelog &amp; Roadmap – Lastbrowser</title>
+<meta name="description" content="Versionshistorie und Roadmap von Lastbrowser: Öffentliche Versionen und kommende Release-Kandidaten.">
+<meta property="og:title" content="Changelog &amp; Roadmap – Lastbrowser">
+<meta property="og:description" content="Alle Neuerungen, Fehlerbehebungen und Meilensteine von Lastbrowser im Überblick.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lastbrowser.com/changelog/">
 <meta property="og:image" content="https://lastbrowser.com/assets/sidekick/sidekick-mascot-512.png">
@@ -128,8 +128,8 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
 <nav>
   <div class="container inner">
     <a href="/" class="logo">
-      <img src="/assets/app-icons/nav-icon.ico" alt="LastBrowser">
-      <div><strong>LastBrowser</strong><span>v0.1.59 Beta · AI-Native</span></div>
+      <img src="/assets/app-icons/nav-icon.ico" alt="Lastbrowser">
+      <div><strong>Lastbrowser</strong><span>v0.1.56 · AI-Native</span></div>
     </a>
     <div class="links">
       <a href="/">Home</a>
@@ -146,22 +146,101 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
 <header class="hero">
   <div class="container">
     <div class="pill-badge">✦ Versionshistorie &amp; Roadmap · Transparent &amp; Kontinuierlich</div>
-    <h1>Was gibt es Neues in <span class="grad">LastBrowser</span>?</h1>
+    <h1>Was gibt es Neues in <span class="grad">Lastbrowser</span>?</h1>
     <p class="lead">Alle Updates, Leistungsverbesserungen, neue Features und die geplante Entwicklungs-Roadmap im Überblick.</p>
   </div>
 </header>
 
 <main class="container">
+  <p>Ältere Einträge beschreiben den damaligen Vertriebsweg. Aktuelle Windows-Downloads führen über den <a href="/download/">Microsoft Store</a>.</p>
 
   <div class="timeline">
+    <div class="release-entry"><div class="release-bullet highlight"></div>
+      <article class="release-card current"><div class="release-header">
+        <span class="release-tag">v0.1.64</span><span class="badge-now">Store-Kandidat</span>
+        <time class="release-date" datetime="2026-12-08">2026-12-08</time></div>
+        <p>Vier Daybreak-Pakete: Loopback-Isolation, Secrets at rest, Agent-Autorität, signierte Updates. Windows-Vertrieb bleibt Microsoft Store. Das MSIX (<code>1.1.64.0</code>) ist gebaut; Partner-Center-Upload und Zertifizierung folgen getrennt.</p>
+        <ul class="release-list">
+          <li><a href="/blog/daybreak-loopback-0-1-64/">Paket 1 · Loopback</a></li>
+          <li><a href="/blog/daybreak-secrets-0-1-64/">Paket 2 · Secrets</a></li>
+          <li><a href="/blog/daybreak-agent-0-1-64/">Paket 3 · Agent</a></li>
+          <li><a href="/blog/daybreak-updates-0-1-64/">Paket 4 · Updates</a></li>
+        </ul></article></div>
 
-        <div class="release-entry" id="v0.1.59"><div class="release-bullet highlight"></div><article class="release-card current"><div class="release-header"><span class="release-tag">v0.1.59</span><time class="release-date" datetime="2026-10-22">2026-10-22</time></div><p>Veröffentlicht am 22. Oktober 2026. Der Installer ist deutlich kleiner (ca. 300 MB statt ca. 610 MB), da Modelldateien nicht mehr mit eingepackt werden. Setup und Portable sind mit einem Certum-Zertifikat signiert; Prüfsummen siehe Downloadseite (SHA-256).</p><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.59">GitHub · v0.1.59</a></article></div>
-        <div class="release-entry" id="v0.1.58"><div class="release-bullet highlight"></div><article class="release-card"><div class="release-header"><span class="release-tag">v0.1.58</span><time class="release-date" datetime="2026-10-17">2026-10-17</time></div><p>Veröffentlicht am 17. Oktober 2026. Beta-Update-Abo mit Hinweis auf unsignierte Daily-Builds; Release-Pipeline für Daily-Beta- und Stable-Kanal; Desktop-Build-Fix und festgezurrte Python-Runtime-Abhängigkeiten für Sidekick. Setup und Portable sind Authenticode-signiert (Certum); Prüfsummen siehe SHA256SUMS.</p><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.58">GitHub · v0.1.58</a></article></div>
+    <div class="release-entry"><div class="release-bullet highlight"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.63</span><span class="badge-now">Store-Kandidat</span>
+        <time class="release-date" datetime="2026-12-08">2026-12-08</time></div>
+        <p>Post-Quantum-Vault Phase&nbsp;A (<code>lb-pq-v1</code>), Daybreak-Highs geschlossen, Windows-Vertrieb Store/MSIX-first. Website priorisiert Store- und Linux-Downloads; Windows-Paketierung bricht ohne gestagte Local-AI-Engines ab.</p>
+        <ul class="release-list">
+          <li><a href="/blog/post-quantum-vault-0-1-63/">Engineering · Post-Quantum Vault</a></li>
+          <li>Shortcuts bleiben im empfangenden Fenster, auch bei abgelösten Tabs.</li>
+        </ul></article></div>
 
-<div class="release-entry" id="v0.1.55"><div class="release-bullet highlight"></div><article class="release-card"><div class="release-header"><span class="release-tag">v0.1.55</span><time class="release-date" datetime="2026-10-12">2026-10-12</time></div><p>Veröffentlicht am 12. Oktober 2026. Standardchat kann während des Starts gestoppt werden; Quickchat zeigt Stop während der Modellsuche. Modellkataloge werden je Profil und Konfiguration wiederverwendet. Bekannte Einschränkungen: Beim ersten Start kann eine schwarze Fläche bis Strg+R erscheinen; die signierte Version ist noch nicht in der VM abgenommen. Eine Verbesserung der Chat-Latenz ist nicht bestätigt.</p><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.55">GitHub · v0.1.55</a></article></div>
+    <div class="release-entry"><div class="release-bullet"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.62</span><span class="badge-now">Beta RC2</span>
+        <time class="release-date" datetime="2026-11-20">2026-11-20</time></div>
+        <p>Unsignierte Windows-Beta: externe Links mit dateiähnlichen Endungen öffnen korrekt; Zurück/Vorwärts-Maustasten navigieren im aktiven Fenster; ausdrücklich gewählte lokale KI-Provider bleiben erhalten. Protected Spaces, Fenster und Store-Skripte auf der Beta-Linie verbessert.</p>
+        <ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/beta-0.1.62-rc2">GitHub beta-0.1.62-rc2</a></li>
+        </ul></article></div>
+
+    <div class="release-entry"><div class="release-bullet"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.61</span><span class="badge-now">Superseded</span>
+        <time class="release-date" datetime="2026-11-01">2026-11</time></div>
+        <p>Interne Store-Linie (nicht als öffentliches GitHub-Tag veröffentlicht): Ollama-Setup und Chat-Routing, Codex-CLI in den Einstellungen, optionale Space-Verschlüsselung (WinFsp / TPM), klarere Privacy-/Support-Texte. Abgelöst durch 0.1.62/0.1.63.</p>
+      </article></div>
+
+    <div class="release-entry"><div class="release-bullet highlight"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.60</span><span class="badge-now">Veröffentlicht</span>
+        <time class="release-date" datetime="2026-10-25">2026-10-25</time></div>
+        <p>Linux-x64-Preview (AppImage/tar.gz), robusterer Sidekick-Start ohne Auth-Timeout, New-Tab-Startseite verbessert. Webhook-Gateway nur noch Loopback; Dashboard-Befehle ohne System-Shell.</p>
+        <ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.60">GitHub v0.1.60</a></li>
+        </ul></article></div>
+
+    <div class="release-entry"><div class="release-bullet"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.59</span><span class="badge-now">Beta</span>
+        <time class="release-date" datetime="2026-10-22">2026-10-22</time></div>
+        <p>Windows-Installer deutlich kleiner (~300&nbsp;MB statt ~610&nbsp;MB), weil Modellgewichte nicht mehr mitgepackt werden. Setup und Portable Certum-signiert.</p>
+        <ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.59">GitHub v0.1.59</a></li>
+        </ul></article></div>
+
+    <div class="release-entry"><div class="release-bullet"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.58</span><span class="badge-now">Veröffentlicht</span>
+        <time class="release-date" datetime="2026-10-17">2026-10-17</time></div>
+        <p>Beta-Update-Abo mit Hinweis auf unsignierte Daily-Builds; Release-Pipelines für Daily-Beta und Stable; GPL-3.0-Nachzug; Desktop-Build-Fix für gehoistetes React.</p>
+        <ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.58">GitHub v0.1.58</a></li>
+        </ul></article></div>
+
+    <!-- v0.1.56 published release -->
+    <div class="release-entry"><div class="release-bullet highlight"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.56</span><span class="badge-now">Veröffentlicht</span>
+        <time class="release-date" datetime="2026-10-13">2026-10-13</time></div>
+        <p>Windows x64: Setup und Portable sind signiert. Linux x64 ist als Preview mit signierten Prüfsummen verfügbar. Downloads und Verifikation stehen auf der Downloadseite.</p><ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.56">GitHub v0.1.56</a></li>
+          <li><a href="/download/#linux-downloads">Windows / Linux x64</a></li>
+        </ul></article></div>
+
+    <div class="release-entry"><div class="release-bullet"></div>
+      <article class="release-card"><div class="release-header">
+        <span class="release-tag">v0.1.55</span><span class="badge-now">Veröffentlicht</span>
+        <time class="release-date" datetime="2026-10-12">2026-10-12</time></div>
+        <p>Standardchat-Stop während des Starts, Quickchat-Stop während der Modellsuche; Modellkataloge je Profil/Konfiguration wiederverwendet. Quelle und Signaturen auf GitHub.</p>
+        <ul class="release-list">
+          <li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.55">GitHub v0.1.55</a></li>
+        </ul></article></div>
 
     <!-- v0.1.53 published release -->
-    <div class="release-entry"><div class="release-bullet highlight"></div><article class="release-card"><div class="release-header"><span class="release-tag">v0.1.53 · veröffentlicht</span><span class="badge-now">Frühere Veröffentlichung</span><span class="release-date">11. Oktober 2026</span></div><p style="color:var(--text);font-size:14px;font-weight:600">Version 0.1.53 wurde am 11. Oktober 2026 veröffentlicht. Sie behebt die blockierte Navigation während der Ersteinrichtung. Setup und Portable sind signiert; die auf der Downloadseite angegebenen SHA-256-Prüfsummen stimmen mit den veröffentlichten GitHub-Dateien überein.</p><ul class="release-list"><li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.53">GitHub-Release v0.1.53</a></li></ul></article></div>
+    <div class="release-entry"><div class="release-bullet highlight"></div><article class="release-card"><div class="release-header"><span class="release-tag">v0.1.53 · veröffentlicht</span><span class="release-date">11. Oktober 2026</span></div><p style="color:var(--text);font-size:14px;font-weight:600">Version 0.1.53 wurde am 11. Oktober 2026 veröffentlicht. Sie behebt die blockierte Navigation während der Ersteinrichtung. Setup und Portable sind signiert; die auf der Downloadseite angegebenen SHA-256-Prüfsummen stimmen mit den veröffentlichten GitHub-Dateien überein.</p><ul class="release-list"><li><a href="https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.53">GitHub-Release v0.1.53</a></li></ul></article></div>
 
     <!-- v0.1.52 release -->
     <div class="release-entry">
@@ -173,10 +252,10 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
           </div>
           <span class="release-date">10. Oktober 2026</span>
         </div>
-        <p style="color:var(--text);font-size:14px;font-weight:600">Release 0.1.52 konsolidiert alle Hotfixes für Tab-Pinning, Profilmenü-Interaktionen, Sitzungserhalt bei OAuth sowie Performance-Optimierungen und Long-Path-Unterstützung auf Windows.</p>
+        <p style="color:var(--text);font-size:14px;font-weight:600">Release 0.1.52 konsolidiert alle Hotfixes für Tab-Pinning, Profilmenü-Interaktionen, Chromium-Identitätserhalt bei OAuth sowie Performance-Optimierungen und Long-Path-Unterstützung auf Windows.</p>
         <ul class="release-list">
           <li><strong>Tab-Pinning &amp; Profilmenü:</strong> Zuverlässiges Drag-and-Drop von gepinnten Tabs sowie nahtlose Klickinteraktionen in allen Auflösungen.</li>
-          <li><strong>Session identity &amp; OAuth:</strong> Vollständige Beibehaltung der Browser-Identität bei Google- und OAuth-Anmeldungen ohne Datenverlust.</li>
+          <li><strong>Chromium Identity &amp; OAuth:</strong> Vollständige Beibehaltung der Chromium-Identität bei Google- und OAuth-Anmeldungen ohne Datenverlust.</li>
           <li><strong>Smart Track Spaces:</strong> Robustere Space-Erstellung und fehlerfreie Hardware-Scans auch bei langen Windows-Dateipfaden.</li>
           <li><strong>Modell-Auswahl &amp; Stabilität:</strong> Sichere Standardauswahl in neuen Profilen und gehärtete Worker-Prozesse.</li>
         </ul>
@@ -224,7 +303,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         <div class="release-header">
           <div style="display:flex;align-items:center;gap:12px">
             <span class="release-tag">v0.1.43</span>
-            <span class="badge-now">Frühere Veröffentlichung</span>
+            
           </div>
           <span class="release-date">2. Oktober 2026</span>
         </div>
@@ -242,7 +321,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         <div class="release-header">
           <div style="display:flex;align-items:center;gap:12px">
             <span class="release-tag">v0.1.42</span>
-            <span class="badge-now">Frühere Veröffentlichung</span>
+            
           </div>
           <span class="release-date">1. Oktober 2026</span>
         </div>
@@ -260,7 +339,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         <div class="release-header">
           <div style="display:flex;align-items:center;gap:12px">
             <span class="release-tag">v0.1.41</span>
-            <span class="badge-now">Frühere Veröffentlichung</span>
+            
           </div>
           <span class="release-date">1. Oktober 2026</span>
         </div>
@@ -279,7 +358,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         <div class="release-header">
           <div style="display:flex;align-items:center;gap:12px">
             <span class="release-tag">v0.1.38</span>
-            <span class="badge-now">Frühere Veröffentlichung</span>
+            
           </div>
           <span class="release-date">29. September 2026</span>
         </div>
@@ -308,7 +387,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         </p>
         <ul class="release-list">
           <li><strong>Teamwork &amp; Smart Track Orchestrator:</strong> Multi-Agenten-Zusammenarbeit (Lead, Researcher, Analyst, Critic) sowie tokenoptimierter Smart Track Modus mit dynamischer Modellauswahl (Low, Medium, High).</li>
-          <li><strong>Fokus-Modus Hover Reveal:</strong> 8px-Randsensor am linken Bildschirmrand blendet die Seitenleiste im Fokus-Modus flüssig als schwebendes Overlay ein, ohne Webseiten zu verschieben.</li>
+          <li><strong>Zen Mode Hover Reveal:</strong> 8px-Randsensor am linken Bildschirmrand blendet die Seitenleiste im Zen Mode flüssig als schwebendes Overlay ein, ohne Webseiten zu verschieben.</li>
           <li><strong>Dock Fisheye &amp; Hover-Titel:</strong> macOS-inspirierte Dock-Animation im eingeklappten Zustand mit Skalierung und Ausblenden benachbarter Icons.</li>
           <li><strong>Space Setup Assistent:</strong> 3-stufiger Einrichtungs-Wizard für neue Spaces mit Profil-Presets (Coding, Research, Media, Blank), Akzentfarben und Modellrouting.</li>
           <li><strong>Downloads Overlay &amp; Floating Dock:</strong> Frei verschiebbares Download-Fenster mit Minimier-Pill und flexiblen Andock-Modi.</li>
@@ -348,7 +427,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
         <ul class="release-list">
           <li><strong>Unified Extension &amp; Skill Hub:</strong> Chrome MV3 WebExtensions und externe MCP-Server vereint unter einem Tastenkürzel (<code>Ctrl+Shift+X</code>).</li>
           <li><strong>Modern Popart Icons:</strong> Neue 32px &amp; 64px Vektor-Icons für die gesamte Sidebar-Navigation.</li>
-          <li><strong>Grounding Anchors:</strong> In-Page-Hervorhebung beim Quervergleich von Web-Inhalten durch Sidekick.</li>
+          <li><strong>Grounding Anchors:</strong> In-Page-Hervorhebung beim Quervergleich von Web-Inhalten durch Nova AI.</li>
         </ul>
       </article>
     </div>
@@ -362,7 +441,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
           <span class="release-date">22. September 2026</span>
         </div>
         <ul class="release-list">
-          <li><strong>KI-Provider-Integrationen:</strong> Anbindung konfigurierbarer Anbieter für Sidekick.</li>
+          <li><strong>KI-Provider-Integrationen:</strong> Anbindung konfigurierbarer Anbieter für Nova AI.</li>
           <li><strong>ConPTY PowerShell-Terminal:</strong> Echtes Windows-Terminal in der Browser-Sidebar mit interaktiver Agent-TUI und <code>doctor</code>-Reparaturbefehl.</li>
           <li><strong>Smart Tab-Discarding:</strong> Automatisches Einfrieren inaktiver Tabs zur drastischen Senkung des RAM- und Akkuverbrauchs.</li>
         </ul>
@@ -375,7 +454,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
   <section class="roadmap-section">
     <h3>🚀 Ausblick &amp; Roadmap</h3>
     <p style="color:var(--muted);font-size:14px;line-height:1.6">
-      Wir entwickeln LastBrowser kontinuierlich weiter. Folgende Meilensteine befinden sich aktuell in der aktiven Entwicklung:
+      Wir entwickeln Lastbrowser kontinuierlich weiter. Folgende Meilensteine befinden sich aktuell in der aktiven Entwicklung:
     </p>
     <div class="roadmap-grid">
       <div class="rm-item">
@@ -397,7 +476,7 @@ footer{padding:40px 0 50px;border-top:1px solid rgba(42,53,80,.6);color:var(--mu
 
 <footer>
   <div class="container footer-row">
-    <div>© 2026 LastBrowser Project · Local-first AI Web Browser</div>
+    <div>© 2026 Lastbrowser Project · Local-First AI Web Browser</div>
     <div class="footer-links">
       <a href="/features/">Features &amp; Vergleich</a>
       <a href="/download/">Download</a>
