@@ -77,3 +77,10 @@ export async function onRequestGet(context) {
     headers,
   });
 }
+
+// HEAD-Anfragen (Linkchecker, Download-Manager) duerfen nicht ins 404 laufen:
+// gleiche Header wie GET, aber ohne Body.
+export async function onRequestHead(context) {
+  const res = await onRequestGet(context);
+  return new Response(null, { status: res.status, headers: res.headers });
+}
