@@ -214,20 +214,65 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // --- 9. Smart OS Detection on Download Page ---
-  var winDownloadBtn = document.getElementById('hero-win-download');
-  var osNotice = document.getElementById('hero-os-notice');
-  if (winDownloadBtn) {
-    var ua = navigator.userAgent || '';
-    var isWin = /Windows/i.test(ua);
-    var isMac = /Macintosh|Mac OS X/i.test(ua);
-    var isLinux = /Linux/i.test(ua) && !/Android/i.test(ua);
-
-    if (isMac || isLinux) {
-      if (osNotice) {
-        osNotice.innerHTML = 'Hinweis: Du besuchst uns von ' + (isMac ? 'macOS' : 'Linux') + '. LastBrowser ist aktuell nativ optimiert für <strong>Windows 10 & 11 (64-Bit)</strong>.';
+  // --- 9. Direkt-Download: OS erkennen, Download startet ohne Zwischenseite ---
+  // Primaere Download-Buttons verlinkten bisher auf die /download/-Seite und von
+  // dort weiter zu GitHub. Jetzt zeigen sie direkt auf die eigenen
+  // /downloads/-Endpunkte (Pages Function, liefert die Datei als Attachment):
+  // Windows -> Setup-Installer, Linux (x64) -> AppImage. Fuer macOS und Mobil
+  // gibt es keinen Build, dort bleibt es bei der Download-Seite als Infoziel.
+  var lbUa = navigator.userAgent || '';
+  var lbIsMac = /Macintosh|Mac OS X/i.test(lbUa);
+  var lbIsArm = /aarch64|arm64/i.test(lbUa);
+  var lbOs = null;
+  if (/Windows/i.test(lbUa)) {
+    lbOs = 'windows';
+  } else if (/Linux/i.test(lbUa) && !/Android/i.test(lbUa) && !lbIsArm) {
+    lbOs = 'linux';
+  }
+  var lbDirect = {
+    windows: '/downloads/setup.exe',
+    linux: '/downloads/appimage'
+  };
+  var lbSwapOsLabel = function(anchor, osName) {
+    var walker = document.createTreeWalker(anchor, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue.indexOf('Windows') !== -1) {
+        node.nodeValue = node.nodeValue.replace(/Windows/g, osName);
       }
     }
+  };
+
+  if (lbOs && lbDirect[lbOs]) {
+    // a) Alle primaeren Download-CTAs (Nav, Hero, Drawer, Sektionen, Footer-Buttons),
+    //    die auf eine /download/-Seite (beliebige Sprache) zeigen, direkt auf die Datei.
+    //    Sprachmenue-Links sind keine CTAs und bleiben unveraendert.
+    document.querySelectorAll('a.btn').forEach(function(a) {
+      if (a.closest('.lang-picker, .lang-menu')) return;
+      var path = a.getAttribute('href') || '';
+      try { path = new URL(path, window.location.origin).pathname; } catch (e) { return; }
+      if (/^\/(?:[a-z]{2}\/)?download\/?$/.test(path)) {
+        a.setAttribute('href', lbDirect[lbOs]);
+        a.setAttribute('download', '');
+        a.setAttribute('data-direct-os', lbOs);
+        if (lbOs === 'linux') lbSwapOsLabel(a, 'Linux');
+      }
+    });
+
+    // b) Download-Seite: Hero-Button ist der Windows-Setup-Button; fuer
+    //    Linux-Nutzer direkt auf das AppImage umbiegen und beschriften.
+    var lbHero = document.getElementById('hero-win-download');
+    if (lbHero && lbOs === 'linux') {
+      lbHero.setAttribute('href', lbDirect.linux);
+      lbHero.setAttribute('download', '');
+      lbHero.setAttribute('data-direct-os', 'linux');
+      lbSwapOsLabel(lbHero, 'Linux');
+    }
+  }
+
+  var osNotice = document.getElementById('hero-os-notice');
+  if (osNotice && lbIsMac) {
+    osNotice.innerHTML = 'Hinweis: Du besuchst uns von macOS. LastBrowser ist aktuell nativ optimiert für <strong>Windows 10 & 11 (64-Bit)</strong>, eine Linux-Vorschau gibt es als AppImage.';
   }
 
   // --- 10. Filterable Feature Matrix ---

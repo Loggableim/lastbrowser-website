@@ -12,6 +12,18 @@ const ASSETS = {
     contentType: 'application/octet-stream',
     disposition: 'attachment; filename="Lastbrowser-0.1.60-x64-portable.exe"',
   },
+  'appimage': {
+    upstream: `https://github.com/Loggableim/lastbrowser/releases/download/${RELEASE_TAG}/Lastbrowser-0.1.60-x86_64.AppImage`,
+    filename: 'Lastbrowser-0.1.60-x86_64.AppImage',
+    contentType: 'application/octet-stream',
+    disposition: 'attachment; filename="Lastbrowser-0.1.60-x86_64.AppImage"',
+  },
+  'linux.tar.gz': {
+    upstream: `https://github.com/Loggableim/lastbrowser/releases/download/${RELEASE_TAG}/Lastbrowser-0.1.60-x64.tar.gz`,
+    filename: 'Lastbrowser-0.1.60-x64.tar.gz',
+    contentType: 'application/octet-stream',
+    disposition: 'attachment; filename="Lastbrowser-0.1.60-x64.tar.gz"',
+  },
   'latest.yml': {
     upstream: `https://github.com/Loggableim/lastbrowser/releases/download/${RELEASE_TAG}/latest.yml`,
     filename: 'latest.yml',
