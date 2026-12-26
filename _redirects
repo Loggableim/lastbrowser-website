@@ -1,7 +1,8 @@
 # Canonical redirects & aliases
 /github      https://github.com/Loggableim/lastbrowser 302
-/win         /download/ 301
-/windows     /download/ 301
+/win         /downloads/setup.exe 302
+/windows     /downloads/setup.exe 302
+/linux       /downloads/appimage 302
 /docs/conpty /docs/terminal/ 301
 /terminal    /docs/terminal/ 301
 /skills      /hub/ 301
