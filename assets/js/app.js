@@ -267,6 +267,15 @@ document.addEventListener('DOMContentLoaded', function() {
       lbHero.setAttribute('download', '');
       lbHero.setAttribute('data-direct-os', 'linux');
       lbSwapOsLabel(lbHero, 'Linux');
+      // Das Hero-Label nennt aus dem Windows-Original noch ".exe" und die
+      // Windows-Dateigroesse; beides passt nicht zum AppImage-Ziel.
+      var lbHeroWalker = document.createTreeWalker(lbHero, NodeFilter.SHOW_TEXT);
+      var lbHeroNode;
+      while ((lbHeroNode = lbHeroWalker.nextNode())) {
+        lbHeroNode.nodeValue = lbHeroNode.nodeValue
+          .replace(/\.exe/g, 'AppImage')
+          .replace(/\s*\([\d.,]+\s*MB\)/g, '');
+      }
     }
   }
 
